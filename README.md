@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Mahesh Kumar
 
-<!--
-**maheshkumarcharan110-cloud/maheshkumarcharan110-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+SysAdmin | DevOps Engineer
 
-Here are some ideas to get you started:
+📍 Badin, Sindh, Pakistan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+Linux • Docker • Git • GitHub • CI/CD • Kubernetes • Cloud Computing • Automation • Social Media
+
+## Education
+
+BS Computer Software Engineering, University of Sindh (2024–2028)
+
+## Experience
+
+DevOps Intern at TechnoFreaks (Nov 2026–Present)
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/mahesh-kumar-8bb19744b/)
